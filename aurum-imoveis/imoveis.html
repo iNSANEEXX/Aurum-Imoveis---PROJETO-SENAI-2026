@@ -11,7 +11,7 @@
   <header class="cabecalho">
     <div class="container cabecalho-conteudo">
       <div class="logo">
-        <span class="logo-name">AURUM</span>
+        <span class="logo-nome">AURUM</span>
         <span class="logo-subtitulo">Imóveis de Alto Padrão</span>
       </div>
       <nav class="navegacao">
@@ -39,7 +39,7 @@
           <select id="f-type">
             <option value="todos">Todos</option>
             <option value="casas">Mansões &amp; Casas</option>
-            <option value="penthouses">Casas nas Florestas</option>
+            <option value="penthouses">Coberturas &amp; Penthouses</option>
             <option value="apartamentos">Apartamentos</option>
             <option value="campo">Campo &amp; Fazendas</option>
           </select>
@@ -63,15 +63,6 @@
           </select>
         </div>
         <div class="grupo-filtro">
-          <label for="f-sort">Ordenar por</label>
-          <select id="f-sort">
-            <option value="padrao">Relevância</option>
-            <option value="menor-preco">Menor Preço</option>
-            <option value="maior-preco">Maior Preço</option>
-            <option value="maior-area">Maior Área</option>
-          </select>
-        </div>
-        <div class="grupo-filtro">
           <label>&nbsp;</label>
           <button id="btn-reset" class="botao-contorno">Limpar</button>
         </div>
@@ -81,9 +72,136 @@
         <input type="text" id="buscar" placeholder="Buscar por nome, bairro ou características...">
       </div>
 
-      <p id="resultando" class="contador-resultados">Carregando...</p>
+      <p id="resultando" class="contador-resultados">6 imóveis encontrados</p>
 
       <div class="grade-cartoes" id="catalog-grid" style="margin-bottom:60px;">
+
+        <!-- Imóvel 1 -->
+        <article class="cartao-imovel" data-tipo="casas" data-cidade="rj" data-preco="38500000">
+          <div class="imagem-cartao">
+            <img src="hero-mansion.jpg" alt="Mansão com Vista Panorâmica">
+            <span class="selo-cartao">Exclusivo</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Joá, Rio de Janeiro - RJ</p>
+            <h3 class="titulo-cartao">Mansão com Vista Panorâmica</h3>
+            <div class="detalhes-cartao">
+              <span>1250 m²</span>
+              <span>5 quartos</span>
+              <span>8 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 38.500.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 2 -->
+        <article class="cartao-imovel" data-tipo="penthouses" data-cidade="sp" data-preco="29000000">
+          <div class="imagem-cartao">
+            <img src="penthouse.jpg" alt="Penthouse Triplex no Itaim">
+            <span class="selo-cartao">Vista 360°</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Itaim Bibi, São Paulo - SP</p>
+            <h3 class="titulo-cartao">Penthouse Triplex no Itaim</h3>
+            <div class="detalhes-cartao">
+              <span>840 m²</span>
+              <span>4 quartos</span>
+              <span>6 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 29.000.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 3 -->
+        <article class="cartao-imovel" data-tipo="casas" data-cidade="sp" data-preco="24500000">
+          <div class="imagem-cartao">
+            <img src="villa-garden.jpg" alt="Residência nos Jardins">
+            <span class="selo-cartao">Design</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+            <h3 class="titulo-cartao">Residência nos Jardins</h3>
+            <div class="detalhes-cartao">
+              <span>920 m²</span>
+              <span>4 quartos</span>
+              <span>6 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 24.500.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 4 -->
+        <article class="cartao-imovel" data-tipo="apartamentos" data-cidade="rj" data-preco="19800000">
+          <div class="imagem-cartao">
+            <img src="leblon-balcony.jpg" alt="Apartamento Frontal Mar">
+            <span class="selo-cartao">Frente Mar</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Leblon, Rio de Janeiro - RJ</p>
+            <h3 class="titulo-cartao">Apartamento Frontal Mar</h3>
+            <div class="detalhes-cartao">
+              <span>420 m²</span>
+              <span>4 quartos</span>
+              <span>4 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 19.800.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 5 -->
+        <article class="cartao-imovel" data-tipo="campo" data-cidade="campo" data-preco="32000000">
+          <div class="imagem-cartao">
+            <img src="fazenda-residence.jpg" alt="Villa Fazenda Boa Vista">
+            <span class="selo-cartao">Campo</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Porto Feliz, Interior - SP</p>
+            <h3 class="titulo-cartao">Villa Fazenda Boa Vista</h3>
+            <div class="detalhes-cartao">
+              <span>1600 m²</span>
+              <span>6 quartos</span>
+              <span>10 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 32.000.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Imóvel 6 -->
+        <article class="cartao-imovel" data-tipo="apartamentos" data-cidade="sp" data-preco="15900000">
+          <div class="imagem-cartao">
+            <img src="jardins-duplex.jpg" alt="Duplex com Adega nos Jardins">
+            <span class="selo-cartao">Duplex</span>
+          </div>
+          <div class="corpo-cartao">
+            <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+            <h3 class="titulo-cartao">Duplex com Adega nos Jardins</h3>
+            <div class="detalhes-cartao">
+              <span>510 m²</span>
+              <span>3 quartos</span>
+              <span>4 vagas</span>
+            </div>
+            <div class="rodape-cartao">
+              <span class="preco-cartao">R$ 15.900.000</span>
+              <a href="index.html#contato" class="botao-contorno">Tenho Interesse</a>
+            </div>
+          </div>
+        </article>
+
       </div>
     </div>
 
@@ -92,7 +210,7 @@
   <footer class="rodape">
     <div class="container rodape-conteudo">
       <span><strong>AURUM</strong> Imóveis de Alto Padrão &copy; 2026</span>
-      <span>LTDA &nbsp;|&nbsp; +55 (62) 99527-ZK3441</span>
+      <span>LTDA &nbsp;|&nbsp; +55 (62) 99527-3441</span>
     </div>
   </footer>
 
