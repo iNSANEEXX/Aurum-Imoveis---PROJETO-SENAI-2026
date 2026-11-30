@@ -30,7 +30,7 @@ function filtrar() {
 
     // Se atender a todos os filtros, exibe; senão, esconde
     if (bateuTipo && bateuCidade && bateuPreco && bateuBusca) {
-      cartao.style.display = "block";
+      cartao.style.display = "";
       contador++;
     } else {
       cartao.style.display = "none";
@@ -71,10 +71,14 @@ if (campoBusca) campoBusca.addEventListener("input", filtrar);
 
 // Envio do formulário de contato
 const formulario = document.querySelector(".formulario-contato");
+const feedbackFormulario = document.getElementById("form-feedback");
 if (formulario) {
   formulario.addEventListener("submit", function (e) {
     e.preventDefault();
-    alert("Mensagem enviada com sucesso! Responderemos em breve.");
+    if (feedbackFormulario) {
+      feedbackFormulario.textContent = "Solicitação registrada nesta demonstração. Nenhum dado foi enviado pela internet.";
+      feedbackFormulario.hidden = false;
+    }
     formulario.reset();
   });
 }

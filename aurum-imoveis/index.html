@@ -4,18 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AURUM | Imóveis de Alto Padrão</title>
-  <meta name="description" content="Imóveis exclusivos em Anápolis-GO.">
+  <meta name="description" content="Curadoria de imóveis de alto padrão no Rio de Janeiro e em São Paulo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..112.5,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="cabecalho">
     <div class="container cabecalho-conteudo">
-      <div class="logo">
+      <a href="index.html" class="logo">
         <span class="logo-nome">AURUM</span>
         <span class="logo-subtitulo">Imóveis de Alto Padrão</span>
-      </div>
-      <nav class="navegacao">
+      </a>
+      <nav class="navegacao" aria-label="Navegação principal">
         <a href="index.html" class="ativo">Início</a>
         <a href="imoveis.html">Imóveis</a>
         <a href="#contato">Contato</a>
@@ -26,28 +29,41 @@
   <main>
 
     <section class="destaque-principal">
-      <div class="container">
-        <h1>Encontre seu imóvel ideal</h1>
-        <p>Curadoria de imóveis de alto padrão em Anápolis-GO.</p>
-        <a href="imoveis.html" class="botao-principal">Ver Imóveis</a>
+      <div class="container hero-grade">
+        <div class="hero-texto">
+          <span class="hero-regiao">Rio de Janeiro &amp; São Paulo</span>
+          <h1>Residências escolhidas pela arquitetura.</h1>
+          <p>Curadoria de casas, coberturas e apartamentos de alto padrão no Rio de Janeiro e em São Paulo.</p>
+          <a href="imoveis.html" class="botao-principal">Ver Imóveis</a>
+        </div>
+        <figure class="hero-midia">
+          <img src="https://images.pexels.com/photos/2476632/pexels-photo-2476632.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Mansão contemporânea com piscina e vista panorâmica no Joá, Rio de Janeiro">
+        </figure>
       </div>
     </section>
 
     <section class="secao" id="destaques">
       <div class="container">
-        <h2>Imóveis em Destaque</h2>
-        <p class="subtitulo">Seleção especial do nosso catálogo.</p>
+        <div class="cabecalho-secao">
+          <div>
+            <h2>Imóveis em Destaque</h2>
+            <p class="subtitulo">Seleção especial do nosso catálogo.</p>
+          </div>
+          <a href="imoveis.html" class="botao-contorno">Ver Todos os Imóveis</a>
+        </div>
 
         <div class="grade-cartoes" id="home-grid">
 
           <!-- Destaque 1 -->
           <article class="cartao-imovel">
             <div class="imagem-cartao">
-              <img src="hero-mansion.jpg" alt="Mansão com Vista Panorâmica">
-              <span class="selo-cartao">Exclusivo</span>
+              <img src="https://images.pexels.com/photos/2476632/pexels-photo-2476632.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Mansão com Vista Panorâmica">
             </div>
             <div class="corpo-cartao">
-              <p class="localizacao-cartao">Joá, Rio de Janeiro - RJ</p>
+              <div class="meta-cartao">
+                <p class="localizacao-cartao">Joá, Rio de Janeiro - RJ</p>
+                <span class="selo-cartao">Exclusivo</span>
+              </div>
               <h3 class="titulo-cartao">Mansão com Vista Panorâmica</h3>
               <div class="detalhes-cartao">
                 <span>1250 m²</span>
@@ -64,11 +80,13 @@
           <!-- Destaque 2 -->
           <article class="cartao-imovel">
             <div class="imagem-cartao">
-              <img src="penthouse.jpg" alt="Penthouse Triplex no Itaim">
-              <span class="selo-cartao">Vista 360°</span>
+              <img src="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Penthouse Triplex no Itaim">
             </div>
             <div class="corpo-cartao">
-              <p class="localizacao-cartao">Itaim Bibi, São Paulo - SP</p>
+              <div class="meta-cartao">
+                <p class="localizacao-cartao">Itaim Bibi, São Paulo - SP</p>
+                <span class="selo-cartao">Vista 360°</span>
+              </div>
               <h3 class="titulo-cartao">Penthouse Triplex no Itaim</h3>
               <div class="detalhes-cartao">
                 <span>840 m²</span>
@@ -85,11 +103,13 @@
           <!-- Destaque 3 -->
           <article class="cartao-imovel">
             <div class="imagem-cartao">
-              <img src="villa-garden.jpg" alt="Residência nos Jardins">
-              <span class="selo-cartao">Design</span>
+              <img src="https://images.pexels.com/photos/13041124/pexels-photo-13041124.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Residência nos Jardins">
             </div>
             <div class="corpo-cartao">
-              <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+              <div class="meta-cartao">
+                <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+                <span class="selo-cartao">Design</span>
+              </div>
               <h3 class="titulo-cartao">Residência nos Jardins</h3>
               <div class="detalhes-cartao">
                 <span>920 m²</span>
@@ -104,34 +124,35 @@
           </article>
 
         </div>
-
-        <div style="text-align:center; margin-top:32px;">
-          <a href="imoveis.html" class="botao-contorno">Ver Todos os Imóveis</a>
-        </div>
       </div>
     </section>
 
     <section class="secao secao-cinza" id="sobre">
-      <div class="container">
-        <h2>Sobre a AURUM</h2>
-        <p>
-          Somos uma imobiliária boutique especializada em imóveis de alto padrão.
-          Atendemos com discrição e profissionalismo clientes que buscam
-          residências exclusivas nos melhores endereços do Brasil.
-        </p>
+      <div class="container sobre-grade">
+        <div class="sobre-texto">
+          <h2>Sobre a AURUM</h2>
+          <p>
+            Somos uma imobiliária boutique especializada em imóveis de alto padrão.
+            Atendemos com discrição e profissionalismo clientes que buscam
+            residências exclusivas nos melhores endereços do Brasil.
+          </p>
+        </div>
         <ul class="lista-sobre">
-          <li>✔ Mais de 18 anos de experiência</li>
-          <li>✔ Portfólio off-market exclusivo</li>
-          <li>✔ Due diligence completa em cada imóvel</li>
-          <li>✔ Atendimento personalizado e confidencial</li>
+          <li>Mais de 18 anos de experiência</li>
+          <li>Portfólio off-market exclusivo</li>
+          <li>Due diligence completa em cada imóvel</li>
+          <li>Atendimento personalizado e confidencial</li>
         </ul>
       </div>
     </section>
 
     <section class="secao" id="contato">
-      <div class="container">
-        <h2>Entre em Contato</h2>
-        <p class="subtitulo">Fale conosco para mais informações ou para agendar uma visita.</p>
+      <div class="container contato-grade">
+        <div class="contato-info">
+          <h2>Entre em Contato</h2>
+          <p class="subtitulo">Fale conosco para mais informações ou para agendar uma visita.</p>
+          <p class="contato-telefone">+55 (62) 99527-3441</p>
+        </div>
 
         <form class="formulario-contato">
           <div class="campo-formulario">
@@ -150,7 +171,10 @@
             <label for="msg">Mensagem</label>
             <textarea id="msg" rows="4" placeholder="Conte-nos o que procura..."></textarea>
           </div>
-          <button type="submit" class="botao-principal" id="enviar">Enviar Mensagem</button>
+          <div>
+            <button type="submit" class="botao-principal" id="enviar">Enviar Mensagem</button>
+          </div>
+          <p id="form-feedback" class="mensagem-confirmacao" role="status" aria-live="polite" hidden></p>
         </form>
       </div>
     </section>
@@ -160,7 +184,7 @@
   <footer class="rodape">
     <div class="container rodape-conteudo">
       <span><strong>AURUM</strong> Imóveis de Alto Padrão &copy; 2026</span>
-      <span> LTDA &nbsp;|&nbsp; +55 (62) 99527-3441</span>
+      <span>LTDA &nbsp;|&nbsp; +55 (62) 99527-3441</span>
     </div>
   </footer>
 

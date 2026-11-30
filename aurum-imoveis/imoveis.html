@@ -4,17 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Imóveis | AURUM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5..112.5,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="cabecalho">
     <div class="container cabecalho-conteudo">
-      <div class="logo">
+      <a href="index.html" class="logo">
         <span class="logo-nome">AURUM</span>
         <span class="logo-subtitulo">Imóveis de Alto Padrão</span>
-      </div>
-      <nav class="navegacao">
+      </a>
+      <nav class="navegacao" aria-label="Navegação principal">
         <a href="index.html">Início</a>
         <a href="imoveis.html" class="ativo">Imóveis</a>
         <a href="index.html#contato">Contato</a>
@@ -33,57 +36,61 @@
     </section>
 
     <div class="container">
-      <div class="barra-filtros">
-        <div class="grupo-filtro">
-          <label for="f-type">Tipo</label>
-          <select id="f-type">
-            <option value="todos">Todos</option>
-            <option value="casas">Mansões &amp; Casas</option>
-            <option value="penthouses">Coberturas &amp; Penthouses</option>
-            <option value="apartamentos">Apartamentos</option>
-            <option value="campo">Campo &amp; Fazendas</option>
-          </select>
+      <div class="painel-filtros">
+        <div class="barra-filtros">
+          <div class="grupo-filtro">
+            <label for="f-type">Tipo</label>
+            <select id="f-type">
+              <option value="todos">Todos</option>
+              <option value="casas">Mansões &amp; Casas</option>
+              <option value="penthouses">Coberturas &amp; Penthouses</option>
+              <option value="apartamentos">Apartamentos</option>
+              <option value="campo">Campo &amp; Fazendas</option>
+            </select>
+          </div>
+          <div class="grupo-filtro">
+            <label for="f-location">Cidade</label>
+            <select id="f-location">
+              <option value="todos">Todas</option>
+              <option value="sp">São Paulo</option>
+              <option value="rj">Rio de Janeiro</option>
+              <option value="campo">Interior SP</option>
+            </select>
+          </div>
+          <div class="grupo-filtro">
+            <label for="f-price">Preço</label>
+            <select id="f-price">
+              <option value="todos">Qualquer</option>
+              <option value="ate20">Até R$ 20 Mi</option>
+              <option value="20a30">R$ 20 a 30 Mi</option>
+              <option value="acima30">Acima R$ 30 Mi</option>
+            </select>
+          </div>
+          <div class="grupo-filtro">
+            <button type="button" id="btn-reset" class="botao-contorno">Limpar</button>
+          </div>
         </div>
-        <div class="grupo-filtro">
-          <label for="f-location">Cidade</label>
-          <select id="f-location">
-            <option value="todos">Todas</option>
-            <option value="sp">São Paulo</option>
-            <option value="rj">Rio de Janeiro</option>
-            <option value="campo">Interior SP</option>
-          </select>
-        </div>
-        <div class="grupo-filtro">
-          <label for="f-price">Preço</label>
-          <select id="f-price">
-            <option value="todos">Qualquer</option>
-            <option value="ate20">Até R$ 20 Mi</option>
-            <option value="20a30">R$ 20 a 30 Mi</option>
-            <option value="acima30">Acima R$ 30 Mi</option>
-          </select>
-        </div>
-        <div class="grupo-filtro">
-          <label>&nbsp;</label>
-          <button id="btn-reset" class="botao-contorno">Limpar</button>
+
+        <div class="busca-filtro">
+          <label for="buscar" class="sr-only">Buscar por nome, bairro ou características</label>
+          <input type="text" id="buscar" placeholder="Buscar por nome, bairro ou características...">
         </div>
       </div>
 
-      <div class="busca-filtro">
-        <input type="text" id="buscar" placeholder="Buscar por nome, bairro ou características...">
-      </div>
+      <p id="resultando" class="contador-resultados" aria-live="polite">6 imóveis encontrados</p>
 
-      <p id="resultando" class="contador-resultados">6 imóveis encontrados</p>
-
-      <div class="grade-cartoes" id="catalog-grid" style="margin-bottom:60px;">
+      <div class="grade-cartoes catalogo-grade" id="catalog-grid">
 
         <!-- Imóvel 1 -->
         <article class="cartao-imovel" data-tipo="casas" data-cidade="rj" data-preco="38500000">
           <div class="imagem-cartao">
-            <img src="hero-mansion.jpg" alt="Mansão com Vista Panorâmica">
-            <span class="selo-cartao">Exclusivo</span>
+            <img src="https://images.pexels.com/photos/2476632/pexels-photo-2476632.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Mansão com Vista Panorâmica">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Joá, Rio de Janeiro - RJ</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Joá, Rio de Janeiro - RJ</p>
+              <span class="selo-cartao">Exclusivo</span>
+            </div>
             <h3 class="titulo-cartao">Mansão com Vista Panorâmica</h3>
             <div class="detalhes-cartao">
               <span>1250 m²</span>
@@ -100,11 +107,13 @@
         <!-- Imóvel 2 -->
         <article class="cartao-imovel" data-tipo="penthouses" data-cidade="sp" data-preco="29000000">
           <div class="imagem-cartao">
-            <img src="penthouse.jpg" alt="Penthouse Triplex no Itaim">
-            <span class="selo-cartao">Vista 360°</span>
+            <img src="https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Penthouse Triplex no Itaim">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Itaim Bibi, São Paulo - SP</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Itaim Bibi, São Paulo - SP</p>
+              <span class="selo-cartao">Vista 360°</span>
+            </div>
             <h3 class="titulo-cartao">Penthouse Triplex no Itaim</h3>
             <div class="detalhes-cartao">
               <span>840 m²</span>
@@ -121,11 +130,13 @@
         <!-- Imóvel 3 -->
         <article class="cartao-imovel" data-tipo="casas" data-cidade="sp" data-preco="24500000">
           <div class="imagem-cartao">
-            <img src="villa-garden.jpg" alt="Residência nos Jardins">
-            <span class="selo-cartao">Design</span>
+            <img src="https://images.pexels.com/photos/13041124/pexels-photo-13041124.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Residência nos Jardins">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+              <span class="selo-cartao">Design</span>
+            </div>
             <h3 class="titulo-cartao">Residência nos Jardins</h3>
             <div class="detalhes-cartao">
               <span>920 m²</span>
@@ -142,11 +153,13 @@
         <!-- Imóvel 4 -->
         <article class="cartao-imovel" data-tipo="apartamentos" data-cidade="rj" data-preco="19800000">
           <div class="imagem-cartao">
-            <img src="leblon-balcony.jpg" alt="Apartamento Frontal Mar">
-            <span class="selo-cartao">Frente Mar</span>
+            <img src="https://images.pexels.com/photos/14025912/pexels-photo-14025912.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Apartamento Frontal Mar">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Leblon, Rio de Janeiro - RJ</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Leblon, Rio de Janeiro - RJ</p>
+              <span class="selo-cartao">Frente Mar</span>
+            </div>
             <h3 class="titulo-cartao">Apartamento Frontal Mar</h3>
             <div class="detalhes-cartao">
               <span>420 m²</span>
@@ -163,11 +176,13 @@
         <!-- Imóvel 5 -->
         <article class="cartao-imovel" data-tipo="campo" data-cidade="campo" data-preco="32000000">
           <div class="imagem-cartao">
-            <img src="fazenda-residence.jpg" alt="Villa Fazenda Boa Vista">
-            <span class="selo-cartao">Campo</span>
+            <img src="https://images.pexels.com/photos/7031595/pexels-photo-7031595.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Villa Fazenda Boa Vista">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Porto Feliz, Interior - SP</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Porto Feliz, Interior - SP</p>
+              <span class="selo-cartao">Campo</span>
+            </div>
             <h3 class="titulo-cartao">Villa Fazenda Boa Vista</h3>
             <div class="detalhes-cartao">
               <span>1600 m²</span>
@@ -184,11 +199,13 @@
         <!-- Imóvel 6 -->
         <article class="cartao-imovel" data-tipo="apartamentos" data-cidade="sp" data-preco="15900000">
           <div class="imagem-cartao">
-            <img src="jardins-duplex.jpg" alt="Duplex com Adega nos Jardins">
-            <span class="selo-cartao">Duplex</span>
+            <img src="https://images.pexels.com/photos/19714324/pexels-photo-19714324.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Duplex com Adega nos Jardins">
           </div>
           <div class="corpo-cartao">
-            <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+            <div class="meta-cartao">
+              <p class="localizacao-cartao">Jardins, São Paulo - SP</p>
+              <span class="selo-cartao">Duplex</span>
+            </div>
             <h3 class="titulo-cartao">Duplex com Adega nos Jardins</h3>
             <div class="detalhes-cartao">
               <span>510 m²</span>
